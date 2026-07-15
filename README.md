@@ -58,7 +58,8 @@ Risk Puanı = Gerçekleşme Olasılığı × Risk Etkisi
 Projeyi bilgisayarınızda çalıştırmak için:
 
 ```bash
-git clone PROJE_GITHUB_LINKI
+git clone
+https://github.com/miydi/karya-risk-management.git
 cd risk-lab
 npm install
 npm run dev
@@ -72,6 +73,6 @@ risk-lab/
 ├── index.html
 ├── package.json
 └── README.md
-NETLIFY_LINKI
+https://willowy-fairy-a6b855.netlify.app/
 Ezgi Çelebi
 Bilgisayar Mühendisliği Öğrencisi
