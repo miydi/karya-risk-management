@@ -1,0 +1,15 @@
+KARYA Canvas Açılışı
+
+1. ZIP dosyasını açın.
+2. App.jsx, IntroCanvas.jsx ve IntroCanvas.css dosyalarını projenizin src klasörüne kopyalayın.
+3. App.jsx için "değiştir" seçeneğini seçin.
+4. Eski RiskIntro.jsx ve RiskIntro.css dosyaları varsa silebilirsiniz.
+5. App.css dosyanıza dokunmayın.
+6. Terminalde npm run dev çalıştırın.
+
+Bu sürüm:
+- Siyah gece açılışı kullanır.
+- Yeşil, turkuaz, mavi, mor ve turuncu parçacık bulutları üretir.
+- İmleç yaklaşınca parçacıkları iter.
+- Parçacıkları aşağıdaki risk alanına doğru toplar.
+- Ekranı gün doğumu gibi aydınlatıp ana sayfaya geçirir.

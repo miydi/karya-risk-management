@@ -1,0 +1,12 @@
+1. risk-lab klasörünün içindekileri yedekleyin.
+2. Bu ZIP içindeki tüm dosyaları risk-lab klasörüne çıkarın.
+3. VS Code terminalinde Command Prompt açın.
+4. Şunları çalıştırın:
+
+cd /d "C:\Users\ezgi çelebi\risk-lab"
+npm install
+npm run dev
+
+PowerShell kullanıyorsanız:
+npm.cmd install
+npm.cmd run dev
